@@ -1,0 +1,5 @@
+py-feat==2.1.5
+torch
+opencv-python
+pandas
+matplotlib

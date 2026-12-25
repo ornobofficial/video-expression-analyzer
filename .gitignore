@@ -1,0 +1,10 @@
+videos/
+results/
+*.mp4
+*.mkv
+*.mov
+*.csv
+*.png
+*.zip
+__pycache__/
+.venv/
